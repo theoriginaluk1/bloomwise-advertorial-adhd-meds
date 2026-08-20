@@ -1,0 +1,564 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>What is ADHD? And how is it used to create drugs for children? | Bloomwise Kids</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Nunito:ital,wght@0,400;0,600;0,700;0,800;1,400;1,600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --cream:#FFFDF8;
+    --purple-bright:#7B2D8E;
+    --purple-deep:#5B2D84;
+    --ink:#2D1B3D;
+    --ink-soft:#3A2352;
+    --card-lavender:#F8F3FB;
+    --card-blush:#FDF1F6;
+    --pill-lavender:#F2E7F8;
+    --magenta:#C9518F;
+    --green:#2F7721;
+    --orange:#F77423;
+    --gold:#FFD166;
+    --lilac:#9F59B8;
+    --radius-card:18px;
+    --radius-pill:999px;
+    --maxw:720px;
+  }
+  *{margin:0;padding:0;box-sizing:border-box;}
+  html{scroll-behavior:smooth;}
+  body{
+    background:var(--cream);
+    color:var(--ink);
+    font-family:'Nunito',sans-serif;
+    font-size:18px;
+    line-height:1.65;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:'Baloo 2',cursive;color:var(--purple-deep);line-height:1.15;}
+  strong{font-weight:800;}
+  em{font-style:italic;}
+  a{color:var(--purple-deep);}
+
+  .wrap{max-width:var(--maxw);margin:0 auto;padding:0 22px;}
+
+  /* ---------- HERO ---------- */
+  .hero{
+    background:var(--purple-bright);
+    border-radius:0 0 50% 50% / 0 0 60px 60px;
+    padding:34px 22px 86px;
+    position:relative;
+    overflow:hidden;
+    text-align:center;
+  }
+  .hero .heart{position:absolute;color:var(--lilac);opacity:.45;font-size:34px;}
+  .hero .h1{top:26px;left:8%;}
+  .hero .h2{top:70px;right:10%;font-size:22px;}
+  .hero .h3{bottom:44px;left:16%;font-size:26px;}
+  .hero .h4{bottom:70px;right:18%;font-size:18px;opacity:.3;}
+  .logo-pill{
+    display:inline-flex;align-items:center;gap:9px;
+    background:#fff;border-radius:var(--radius-pill);
+    padding:11px 26px;
+    font-family:'Baloo 2',cursive;font-weight:800;font-size:26px;color:var(--green);
+    box-shadow:0 4px 16px rgba(0,0,0,.12);
+  }
+  .logo-pill .flower{color:var(--orange);font-size:24px;}
+  .hero-eyebrow{
+    margin-top:16px;
+    color:var(--gold);
+    font-weight:800;font-size:12px;letter-spacing:.22em;text-transform:uppercase;
+  }
+
+  /* ---------- ARTICLE HEAD ---------- */
+  .article-head{margin-top:-42px;position:relative;z-index:2;text-align:center;}
+  .advertorial-tag{
+    display:inline-block;background:var(--pill-lavender);color:var(--purple-deep);
+    border-radius:var(--radius-pill);padding:6px 18px;
+    font-size:11.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;
+  }
+  .article-head h1{
+    font-size:clamp(30px,5.4vw,44px);
+    margin:18px auto 14px;
+    max-width:640px;
+  }
+  .deck{
+    font-size:19px;color:var(--ink-soft);font-weight:600;
+    max-width:620px;margin:0 auto 22px;
+  }
+  .chips{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-bottom:26px;}
+  .chip{
+    background:#fff;border:1px solid #EFE6F5;border-radius:var(--radius-pill);
+    padding:8px 18px;font-size:14px;font-weight:800;color:var(--ink-soft);
+    box-shadow:0 2px 8px rgba(91,45,132,.06);
+  }
+  .byline{
+    font-size:13px;color:#8a7b96;font-weight:600;margin-bottom:30px;
+  }
+
+  .art{margin:30px 0;border-radius:var(--radius-card);overflow:hidden;box-shadow:0 8px 26px rgba(91,45,132,.14);}
+  .art img,.art video{display:block;width:100%;height:auto;}
+
+  /* ---------- BODY ---------- */
+  .article{padding:6px 0 20px;}
+  .article h2{
+    font-size:clamp(24px,4vw,31px);
+    margin:52px 0 8px;
+  }
+  .article .eyebrow{
+    color:var(--magenta);
+    font-weight:800;font-size:12.5px;letter-spacing:.2em;text-transform:uppercase;
+    margin:52px 0 -44px;
+  }
+  .article p{margin:18px 0;}
+  .lead-line{font-size:20px;font-weight:700;color:var(--ink-soft);}
+  .callout-mini{
+    background:var(--card-blush);
+    border-radius:var(--radius-card);
+    padding:20px 24px;margin:24px 0;
+    font-weight:700;color:var(--ink-soft);
+  }
+
+  /* dark panel */
+  .dark-panel{
+    background:var(--purple-deep);
+    color:#fff;border-radius:var(--radius-card);
+    padding:28px 28px;margin:30px 0;
+    box-shadow:0 10px 28px rgba(91,45,132,.28);
+  }
+  .dark-panel .panel-eyebrow{
+    color:var(--gold);font-weight:800;font-size:11.5px;letter-spacing:.2em;text-transform:uppercase;margin-bottom:8px;
+  }
+  .dark-panel h3{color:#fff;font-size:23px;margin-bottom:8px;}
+  .dark-panel p{color:#EFE4F7;margin:10px 0 0;font-size:16.5px;}
+
+  /* side effect list */
+  .fx-list{list-style:none;margin:22px 0;}
+  .fx-list li{
+    background:#fff;border:1px solid #F1E8F6;border-radius:14px;
+    padding:15px 18px 15px 46px;margin:10px 0;position:relative;
+    font-size:16.5px;box-shadow:0 2px 8px rgba(91,45,132,.05);
+  }
+  .fx-list li::before{
+    content:"!";position:absolute;left:16px;top:15px;
+    width:20px;height:20px;border-radius:50%;
+    background:var(--card-blush);color:var(--magenta);
+    font-weight:800;font-size:13px;display:flex;align-items:center;justify-content:center;
+    font-family:'Baloo 2',cursive;
+  }
+  .midnight-quote{
+    font-style:italic;font-size:21px;font-weight:600;color:var(--purple-deep);
+    text-align:center;margin:30px auto;max-width:480px;
+  }
+
+  /* study card */
+  .study-card{
+    background:var(--card-lavender);
+    border-radius:var(--radius-card);
+    padding:24px;margin:28px 0;
+    display:flex;flex-wrap:wrap;align-items:center;gap:16px;justify-content:space-between;
+  }
+  .study-card .study-info{flex:1 1 320px;}
+  .study-card .study-label{
+    font-size:11.5px;font-weight:800;letter-spacing:.18em;text-transform:uppercase;color:var(--magenta);margin-bottom:6px;
+  }
+  .study-card h3{font-size:18.5px;margin-bottom:4px;}
+  .study-card .study-src{font-size:13.5px;color:#8a7b96;font-weight:700;}
+  .btn{
+    display:inline-block;border-radius:var(--radius-pill);
+    font-family:'Nunito',sans-serif;font-weight:800;font-size:15.5px;
+    padding:13px 26px;text-decoration:none;transition:transform .15s ease, box-shadow .15s ease;
+    text-align:center;
+  }
+  .btn:hover{transform:translateY(-1px);}
+  .btn-primary{background:var(--purple-deep);color:#fff;box-shadow:0 6px 18px rgba(91,45,132,.3);}
+  .btn-secondary{background:var(--pill-lavender);color:var(--purple-deep);}
+
+  /* stat trio */
+  .stat-row{display:flex;gap:12px;flex-wrap:wrap;margin:26px 0;}
+  .stat{
+    flex:1 1 140px;background:#fff;border:1px solid #F1E8F6;border-radius:var(--radius-card);
+    padding:20px 14px;text-align:center;box-shadow:0 2px 10px rgba(91,45,132,.05);
+  }
+  .stat .num{font-family:'Baloo 2',cursive;font-weight:800;font-size:30px;color:var(--purple-deep);}
+  .stat .lbl{font-size:13px;font-weight:700;color:#6e5c80;margin-top:2px;}
+
+  /* four locks */
+  .locks{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin:26px 0;}
+  .lock{
+    background:var(--card-blush);border-radius:var(--radius-card);padding:20px;
+  }
+  .lock .badge{
+    width:30px;height:30px;border-radius:10px;background:var(--purple-deep);color:#fff;
+    font-family:'Baloo 2',cursive;font-weight:800;font-size:15px;
+    display:flex;align-items:center;justify-content:center;margin-bottom:10px;
+  }
+  .lock h3{font-size:16.5px;margin-bottom:4px;}
+  .lock p{font-size:14.5px;margin:0;color:#5c4a6e;}
+  @media(max-width:560px){.locks{grid-template-columns:1fr;}}
+
+  /* meltable bullets */
+  .melt-list{list-style:none;margin:20px 0;}
+  .melt-list li{
+    padding:12px 16px 12px 44px;position:relative;font-size:17px;margin:8px 0;
+    background:var(--card-lavender);border-radius:14px;
+  }
+  .melt-list li::before{
+    content:"✓";position:absolute;left:16px;top:11px;color:var(--green);font-weight:800;font-size:17px;
+  }
+
+  /* testimonials */
+  .tcard{
+    background:#fff;border-radius:var(--radius-card);
+    border-left:6px solid var(--gold);
+    box-shadow:0 4px 16px rgba(91,45,132,.08);
+    padding:22px 24px;margin:16px 0;
+  }
+  .tcard .stars{color:var(--gold);font-size:17px;letter-spacing:2px;margin-bottom:8px;}
+  .tcard blockquote{font-style:italic;font-size:16.5px;color:var(--ink-soft);}
+  .tcard .attr{
+    margin-top:12px;font-size:12px;font-weight:800;letter-spacing:.14em;text-transform:uppercase;color:#8a7b96;
+  }
+
+  /* timeline */
+  .timeline{margin:24px 0;}
+  .t-step{
+    display:flex;gap:16px;margin:14px 0;align-items:flex-start;
+  }
+  .t-step .t-badge{
+    flex:0 0 auto;background:var(--purple-deep);color:#fff;border-radius:12px;
+    font-family:'Baloo 2',cursive;font-weight:700;font-size:13px;
+    padding:8px 12px;white-space:nowrap;margin-top:2px;
+  }
+  .t-step p{margin:0;font-size:16.5px;}
+
+  /* med warning */
+  .med-note{
+    background:var(--card-blush);
+    border:1.5px solid #F3D9E7;
+    border-radius:var(--radius-card);
+    padding:20px 24px;margin:34px 0;
+    font-weight:800;color:var(--ink-soft);font-size:16.5px;
+  }
+
+  /* offer */
+  .offer{
+    background:var(--purple-deep);
+    border-radius:22px;
+    padding:36px 30px;margin:40px 0;
+    text-align:center;color:#fff;
+    box-shadow:0 14px 34px rgba(91,45,132,.32);
+    position:relative;overflow:hidden;
+  }
+  .offer .panel-eyebrow{color:var(--gold);font-weight:800;font-size:12px;letter-spacing:.22em;text-transform:uppercase;}
+  .offer h2{color:#fff;font-size:clamp(26px,4.6vw,34px);margin:10px 0 8px;}
+  .offer p{color:#EFE4F7;font-size:16.5px;max-width:480px;margin:0 auto;}
+  .offer .melt-facts{
+    display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:20px 0;
+  }
+  .offer .melt-facts span{
+    background:rgba(255,255,255,.12);border-radius:var(--radius-pill);
+    padding:7px 16px;font-size:13.5px;font-weight:800;
+  }
+  .offer .btn-gold{
+    background:var(--gold);color:var(--ink);font-size:17px;padding:16px 34px;margin-top:8px;
+  }
+  .offer .kicker{margin-top:18px;font-size:15px;color:#D9C6EA;font-style:italic;}
+
+  /* FAQ */
+  .faq{margin:30px 0;}
+  .faq details{
+    background:var(--card-lavender);border-radius:16px;margin:10px 0;
+    padding:0;overflow:hidden;
+  }
+  .faq summary{
+    cursor:pointer;list-style:none;
+    padding:18px 22px;
+    font-weight:800;font-size:16.5px;color:var(--purple-deep);
+    display:flex;justify-content:space-between;align-items:center;gap:12px;
+  }
+  .faq summary::-webkit-details-marker{display:none;}
+  .faq summary::after{content:"+";font-family:'Baloo 2',cursive;font-size:22px;color:var(--magenta);}
+  .faq details[open] summary::after{content:"–";}
+  .faq .faq-body{padding:0 22px 18px;font-size:16px;}
+
+  /* footer */
+  .legal{
+    font-size:12.5px;color:#9a8ba8;line-height:1.6;
+    border-top:1px solid #F0E7F6;
+    padding:28px 0 46px;margin-top:44px;
+  }
+  .legal p{margin:10px 0;}
+  .footer-brand{
+    text-align:center;font-size:12px;font-weight:800;letter-spacing:.16em;text-transform:uppercase;color:#b6a6c4;
+    padding-bottom:40px;
+  }
+
+  /* sticky CTA mobile */
+  .sticky-cta{
+    position:fixed;left:0;right:0;bottom:0;z-index:50;
+    background:rgba(255,253,248,.96);backdrop-filter:blur(6px);
+    border-top:1px solid #EFE6F5;
+    padding:10px 16px calc(10px + env(safe-area-inset-bottom));
+    display:flex;justify-content:center;
+  }
+  .sticky-cta .btn{width:100%;max-width:420px;}
+  @media(min-width:760px){.sticky-cta{display:none;}}
+  body{padding-bottom:76px;}
+  @media(min-width:760px){body{padding-bottom:0;}}
+
+  @media(prefers-reduced-motion:reduce){
+    *{transition:none!important;scroll-behavior:auto!important;}
+  }
+</style>
+</head>
+<body>
+
+<!-- ================= HERO ================= -->
+<header class="hero">
+  <span class="heart h1">❤</span><span class="heart h2">❤</span><span class="heart h3">❤</span><span class="heart h4">❤</span>
+  <div class="logo-pill"><span class="flower">✿</span>Bloomwise</div>
+  <div class="hero-eyebrow">Kids · Focus &amp; Behavior</div>
+</header>
+
+<!-- ================= ARTICLE HEAD ================= -->
+<div class="wrap article-head">
+  <span class="advertorial-tag">Advertorial</span>
+  <h1>What is ADHD? And how is it used to create drugs for children?</h1>
+  <p class="deck">A plain-English look at the most common brain condition diagnosed in kids, the billion-dollar pill business built on top of it, the one-in-three kids that business quietly fails, and the 2019 study that tested a kitchen spice against the #1 drug.</p>
+  <div class="chips">
+    <span class="chip">#1 Kids Meltable</span>
+    <span class="chip">14-in-1</span>
+    <span class="chip">Powered by Saffron</span>
+    <span class="chip">0 Sugar</span>
+  </div>
+  <p class="byline">Bloomwise Kids · hellobloomkids.com · Updated August 2026</p>
+
+  <figure class="art"><video autoplay muted loop playsinline preload="metadata" poster="assets/slot01-hero-mom-son.jpg"><source src="assets/video-hero-homework.mp4" type="video/mp4"></video></figure>
+  </div>
+</div>
+
+<!-- ================= ARTICLE ================= -->
+<main class="wrap article">
+
+  <p class="eyebrow">The question</p>
+  <h2>Start with the question nobody slows down to answer</h2>
+  <p>If you're reading this, someone has put the letters A-D-H-D next to your child's name. Maybe a teacher. Maybe a doctor. Maybe your own 2am search history.</p>
+  <p>And here is what usually happens next. Someone explains the condition to you in about ninety seconds, you fill out a checklist, and the talk jumps straight to the prescription. The <em>what is it</em> gets skipped on the way to <em>here's the pill for it.</em></p>
+  <p>That skip matters. Because ADHD is not just a diagnosis. It is also the base of one of the biggest kids' medicine businesses in the world. You can't judge what you're being offered until you understand both halves: the condition, and the business built around it.</p>
+  <p class="lead-line">So let's do both. Slowly. In plain words.</p>
+
+  <p class="eyebrow">Part one</p>
+  <h2>What ADHD actually is</h2>
+  <p>At the front of your child's brain, right behind the forehead, sits the part that runs the show. Think of it as an air traffic control tower. It decides what gets attention. It holds "shoes, teeth, backpack" in mind long enough to actually do it. And it owns the pause button: that half-second between <em>I want to throw this</em> and throwing it.</p>
+
+  <figure class="art"><picture><source srcset="assets/slot02-brain-tower.webp" type="image/webp"><img src="assets/slot02-brain-tower.jpg" alt="Illustration: brain character on a control tower, strong signal versus static" loading="lazy" width="1600"></picture></figure>
+  </div>
+
+  <p>That tower runs on brain chemicals. The main one is called dopamine. Forget what the internet told you about dopamine being the "happy chemical." In the front of the brain, dopamine works like the signal on a radio. Strong signal, clear message. Weak signal, static.</p>
+  <p>Strip away the science talk and ADHD comes down to this: <strong>the signal runs weak, and the tower grows up slower than the rest of the child.</strong> Study after study shows this part of the brain in kids with ADHD developing years behind schedule. Your bright, funny, exhausting nine-year-old can be running his control tower on a six-year-old's wiring.</p>
+  <p>Three things follow from that, and each one matters for the rest of this page.</p>
+  <p><strong>It is not a discipline problem.</strong> When he "won't" start homework, your instruction turned to static somewhere between his ears and the part of his brain that acts. He isn't refusing you.</p>
+  <p><strong>It is not a parenting failure.</strong> The 4pm meltdown, after six calm hours at school, is a tower that worked at full power all day finally shutting down in the only place safe enough to crash. He falls apart with you because you are the safest person in his world. The meltdowns aren't proof you're failing. They're proof you're trusted.</p>
+  <p><strong>And nobody argues about any of this.</strong> Doctors, drug companies, natural health researchers: everyone agrees on what's happening. The signal is weak. The entire fight, and the entire industry, is about how to make it stronger.</p>
+  <div class="callout-mini">Hold onto that last sentence. Everything below hangs on it.</div>
+
+  <p class="eyebrow">Part two</p>
+  <h2>How that diagnosis becomes a pill business</h2>
+  <p>Here is the part the ninety-second explanation never covers.</p>
+  <p>Once "weak signal" became the accepted answer, the drug companies' fix was simple: turn up the volume. Their drugs stop the brain from clearing away dopamine, so more of it stays active. That's Ritalin and Concerta (the drug inside both is called methylphenidate), and the Adderall family. The signal gets louder within the hour.</p>
+  <p>It works. Truly, measurably, for many kids. We won't insult you by pretending it doesn't.</p>
+  <p>But understand what ADHD became once that fix existed: <strong>a prescription that never ends.</strong> These pills don't repair the tower. They turn up the volume for a few hours, wear off by evening, and must be taken again tomorrow. A child diagnosed at seven is a customer until adulthood. Refill after refill. Dose change after dose change. New version after new version. That's why the pharmacy shelf now holds fast-acting, slow-release, nighttime, patch, chewable and liquid versions of what is basically the same idea, each one with its own patent protecting the profit.</p>
+  <p>None of that is a conspiracy. It's just a business, and it's working exactly as designed. Millions of American children take these pills, and the ADHD drug business is worth tens of billions worldwide and keeps growing.</p>
+  <p>The problem isn't that the drugs exist. For some children they're the right call. The problem is what the business does to the conversation in the doctor's office. A 12-minute visit is built to answer one thing: does this child qualify, and do we prescribe. There's no time for the question underneath it. <strong>What is this child's brain missing, and is turning up the volume the only option?</strong></p>
+  <p>Before you say yes to the pill, you deserve to read the fine print. So let's read it together, straight from the drug makers' own warning labels. Their documents. Their words.</p>
+
+  <ul class="fx-list">
+    <li><strong>Less appetite and weight loss.</strong> Printed on the warning label of every one of these drugs.</li>
+    <li><strong>Slowed growth over long use.</strong> The label tells doctors to keep measuring the child's height and weight, and to think about pausing the drug if the child stops growing normally. In one drug maker's own study, kids on the sugar pill gained a full kilogram while kids on the real drug gained almost nothing.</li>
+    <li><strong>Trouble sleeping.</strong> In a kid whose sleep was already a nightly battle.</li>
+    <li><strong>Anxiety, restlessness, crankiness, sudden mood swings.</strong> Straight from the label.</li>
+    <li><strong>Faster heartbeat and higher blood pressure.</strong></li>
+    <li><strong>Problems when stopping:</strong> crankiness, nightmares, broken sleep.</li>
+  </ul>
+
+  <p>And then the one line no label prints. The sentence moms type to each other at midnight:</p>
+  <p class="midnight-quote">"He's calm now. But he's not him."</p>
+  <p>You never asked for a quieter child. You asked for your child, with a fair shot at a school day.</p>
+  <p>One more number, and it comes from medical research, not from us: <strong>about 30% of children either don't respond to these drugs or can't handle the side effects.</strong> Nearly one in three. The industry's main answer fails or hurts a third of the kids it's sold for. And for years, the industry's response to that third has mostly been yet another version of the same pill.</p>
+  <p>So if you've been putting off that prescription, understand what your hesitation really is. It isn't fear. <strong>It's paying attention.</strong></p>
+  <p>But putting it off isn't a plan either. Most moms get stuck right there, too worried to medicate and too desperate to do nothing, and whole school years disappear in that gap. What comes next is for that gap.</p>
+
+  <p class="eyebrow">Part three</p>
+  <h2>The question the pill business never asks</h2>
+  <p>Remember what everyone agrees on: the signal is weak.</p>
+  <p>Turning up the volume is one answer. Here's the other one, and it starts with a fact so simple it gets skipped. <strong>The brain doesn't make its chemicals out of thin air. It builds them.</strong> And building needs raw materials.</p>
+  <p>The brain makes dopamine using specific helpers from food. Magnesium helps run hundreds of jobs in the body, including calming the nervous system. Zinc is directly involved in how the brain handles dopamine. B12, vitamin D, and choline all sit somewhere on the road between what a child eats and how well that tower holds a signal.</p>
+
+  <figure class="art"><picture><source srcset="assets/slot03-picky-plate.webp" type="image/webp"><img src="assets/slot03-picky-plate.jpg" alt="A picky eater plate: chicken nuggets, plain pasta, crackers and cheese" loading="lazy" width="1600"></picture></figure>
+  </div>
+
+  <p>Now think about what a real seven-year-old actually eats. Chicken nuggets, plain pasta, crackers, cheese, and maybe one fruit if you're lucky. The same five foods, over and over. And the moment you put anything new on the plate, he pushes it away without even tasting it.</p>
+  <p>We won't tell you that missing nutrients cause ADHD. They don't, and anyone who says so is selling.</p>
+  <p>Our point is smaller and much harder to argue with. <strong>A tower that already runs a weak signal, built from incomplete raw materials, is doing a hard job the hard way.</strong> And out of everything in this situation, that's the one thing you can act on this week. No prescription. No controlled drug. No judgment on your parenting.</p>
+  <p>The fair pushback: fine, but is there any real proof that something natural can move the needle on actual ADHD symptoms? Or is this just wellness talk?</p>
+  <p>Fair question. Here's the answer that made a medical journal's editor look twice.</p>
+
+  <p class="eyebrow">Part four</p>
+  <h2>The study that tested a spice against the #1 drug</h2>
+  <p>In 2019, researchers at a major university medical school in Tehran published a study in a respected children's medicine journal that most parents have never been shown.</p>
+  <p>Fifty-four kids and teens, ages 6 to 17, all diagnosed with ADHD. Split into two groups by coin flip, basically. And "double-blind," which means no family and no doctor knew which child got which. That's the setup scientists trust most, because nobody can imagine results into existence.</p>
+  <p>Half got methylphenidate. The drug inside Ritalin. The gold standard.</p>
+  <p>Half got <strong>saffron.</strong> The kitchen spice. Twenty to thirty milligrams a day, matched to each child's body weight, the same way the drug was.</p>
+
+  <figure class="art"><video autoplay muted loop playsinline preload="metadata" poster="assets/slot04-saffron-macro.jpg"><source src="assets/video-saffron-broll.mp4" type="video/mp4"></video></figure>
+  </div>
+
+  <div class="stat-row">
+    <div class="stat"><div class="num">54</div><div class="lbl">children in the trial</div></div>
+    <div class="stat"><div class="num">6</div><div class="lbl">weeks, double-blind</div></div>
+    <div class="stat"><div class="num">2</div><div class="lbl">groups: spice vs drug</div></div>
+  </div>
+
+  <p>Six weeks later, every child was scored on the standard ADHD checklists that doctors use, one filled by parents and one by teachers.</p>
+  <p><strong>The two groups came out the same.</strong> Both improved. The journal's chief editor called the finding fascinating and said it deserved follow-up.</p>
+  <p>And notice what saffron is not. It is not a stimulant. It carries none of the appetite and growth warnings printed on the drug labels you read earlier. In this study, a spice held its own against the strongest drug on the market without belonging to the drug class those warnings come from.</p>
+
+  <div class="study-card">
+    <div class="study-info">
+      <div class="study-label">Read the study</div>
+      <h3>Crocus sativus L. Versus Methylphenidate in Treatment of Children with ADHD: A Randomized, Double-Blind Pilot Study</h3>
+      <div class="study-src">Baziar S, et al. · J Child Adolesc Psychopharmacol, 2019 · doi:10.1089/cap.2018.0146</div>
+    </div>
+    <a class="btn btn-secondary" href="https://journals.sagepub.com/doi/10.1089/cap.2018.0146" target="_blank" rel="noopener">Open study ↗</a>
+  </div>
+
+  <p>Now the honest paragraph. The one most pages like this skip.</p>
+  <p>This was a small first study. Fifty-four kids, one clinic, six weeks, and no sugar-pill group to compare against, which means some of the improvement in both groups could be time and hope doing the work. The researchers said so themselves. They called the results early and asked for bigger, longer studies.</p>
+  <p>Why show you the limits instead of just the exciting part? Because you've been burned by supplement marketing before. Probably a whole drawer's worth. You're not shopping for another miracle. You're shopping for someone who will show you exactly where the proof ends.</p>
+  <p>Here's where it ends. And here's what stands. Saffron works on the same brain chemicals the drug targets, just by a gentler route, and the research has stayed promising enough that new studies keep coming. This isn't grandma's folk remedy. It's early, real, imperfect human evidence. And it points at the exact problem everyone already agrees on.</p>
+
+  <p class="eyebrow">Part five</p>
+  <h2>Why Bloomwise exists, and why it isn't just a saffron pill</h2>
+  <p>Because one nutrient is one lever, and this was never a one-lever problem.</p>
+  <p>That's also why everything you already tried ended up on the shelf of shame. The magnesium. The fish oil. The gummies with the cartoon fox. Each one pulled a single lever, at a dose chosen for the label instead of the child, and each one quietly failed alone.</p>
+
+  <figure class="art"><picture><source srcset="assets/slot05-ingredient-panel.webp" type="image/webp"><img src="assets/slot05-ingredient-panel.jpg" alt="Powered by Saffron: the 14-in-1 ingredient panel" loading="lazy" width="1600"></picture></figure>
+  </div>
+
+  <p><strong>Bloomwise Kids Meltable is 14 in 1.</strong> The only one on the market. Saffron together with magnesium, zinc, vitamin D, B12, choline, L-theanine (a calming compound from green tea), good gut bacteria, and more. Raw materials for building brain chemicals. Minerals for calming the nervous system. Gut support underneath it all, because gut health and brain health are connected. Fourteen workers on the same job site. Nobody else stacks all fourteen. And no other kids' supplement on the market includes saffron at all.</p>
+
+  <div class="locks">
+    <div class="lock"><div class="badge">1</div><h3>The ONLY 14-in-1 kids supplement</h3><p>Fourteen active ingredients in one meltable. Nobody else stacks this.</p></div>
+    <div class="lock"><div class="badge">2</div><h3>The ONLY kids meltable</h3><p>Everyone else is gummies, liquid or powder. Melts in the mouth, absorbs better.</p></div>
+    <div class="lock"><div class="badge">3</div><h3>The ONLY one with saffron</h3><p>The rare ingredient, clinically studied for mood support.</p></div>
+    <div class="lock"><div class="badge">4</div><h3>All-natural. Zero sugar.</h3><p>No sugar. No gummies. No daily battles.</p></div>
+  </div>
+
+  <p><strong>And it's a meltable. The only one out there.</strong> Everyone else sells gummies, liquids, powders. If you've ever lost a twenty-minute standoff over a chalky drink, you already know this is not a small detail.</p>
+
+  <ul class="melt-list">
+    <li>Melts on the tongue in seconds. No swallowing. No fight.</li>
+    <li><strong>Zero sugar.</strong> Gummies are candy wearing a vitamin label, and you're already managing the 3pm sugar crash.</li>
+    <li>No hiding it in yogurt and praying.</li>
+  </ul>
+
+  <p>A supplement only works if your child actually takes it, every single day, without a fight. That's the part nobody else solved. So we built the whole product around it.</p>
+
+  <figure class="art"><picture><source srcset="assets/slot06-bottle-scene.webp" type="image/webp"><img src="assets/slot06-bottle-scene.jpg" alt="Bloomwise Kids Meltable bottle with berries, saffron and honey" loading="lazy" width="1600"></picture></figure>
+  </div>
+
+  <p class="eyebrow">Real parents</p>
+  <h2>What moms actually say</h2>
+  <p>Posted under our live ads, word for word, spelling and all:</p>
+
+  <div class="tcard">
+    <div class="stars">★★★★★</div>
+    <blockquote>"I read a testimonial two weeks ago. Im at the end of my ropes with the meltdowns and behavior issues. This is day 4. The transformation is amazing i am so excited that these work! Highly recommend! You won't be disappointed!"</blockquote>
+    <div class="attr">Mary Turner · Facebook</div>
+  </div>
+  <div class="tcard">
+    <div class="stars">★★★★★</div>
+    <blockquote>"My 8 year old has been taking these almost 3 weeks. He really has been better regulated lately. A few tantrums here and there but I do notice an improvement."</blockquote>
+    <div class="attr">Stephanie Peltz · Facebook</div>
+  </div>
+  <div class="tcard">
+    <div class="stars">★★★★★</div>
+    <blockquote>"Everything I've read says it takes about 60 days before Saffron starts working. And I use it for my son and indeed it took about 60 days."</blockquote>
+    <div class="attr">Amy Garner · Facebook</div>
+  </div>
+
+  <p>Read Stephanie's twice. <em>A few tantrums here and there, but I do notice an improvement.</em> That's what this really looks like. Not a brand-new child. A longer fuse. Homework in twenty minutes instead of ninety. Shoes on without a war.</p>
+  <p>And Amy just handed you the most useful sentence on this page: <strong>about 60 days.</strong></p>
+
+  <p class="eyebrow">Set expectations</p>
+  <h2>What to honestly expect</h2>
+  <div class="timeline">
+    <div class="t-step"><span class="t-badge">Weeks 1–2</span><p>Most parents notice nothing. A few notice calmer evenings. Anyone promising a new child in four days is selling, not helping.</p></div>
+    <div class="t-step"><span class="t-badge">Weeks 3–6</span><p>This is where the "he's been better lately" reports start. Quicker recovery after upsets. A longer gap between the trigger and the blow-up.</p></div>
+    <div class="t-step"><span class="t-badge">Weeks 8–12</span><p>This is when the saffron research says the effect has had time to build, and when the moms who stuck with it report the changes that last.</p></div>
+  </div>
+  <p>A pill works in 45 minutes because it floods the system. Nutrition works by giving a growing brain what it builds with, and building takes weeks. We'd rather you know that today than feel cheated on day nine.</p>
+
+  <div class="med-note">One thing before the offer: if your child already takes ADHD medication, do not stop or change it because of an article. That decision belongs with your child's doctor, always.</div>
+
+  <!-- ================= OFFER ================= -->
+  <section class="offer" id="offer">
+    <div class="panel-eyebrow">Back to School Sale</div>
+    <h2>50% OFF your first order</h2>
+    <p>The biggest discount Bloomwise runs all year. Our Black Friday. The whole store, first order.</p>
+    <div class="melt-facts">
+      <span>60 meltables · full month</span>
+      <span>Zero sugar</span>
+      <span>Vegan · Non-GMO</span>
+      <span>3rd-party tested</span>
+    </div>
+    <a class="btn btn-gold" href="https://hellobloomkids.com" target="_blank" rel="noopener">Claim 50% OFF — Back to School →</a>
+    <p class="kicker">The prescription pad will still be there next month. This question won't wait as patiently: what is his brain building with right now?</p>
+  </section>
+
+  <p class="eyebrow">FAQ</p>
+  <h2>Questions moms ask before ordering</h2>
+  <div class="faq">
+    <details>
+      <summary>Does this replace ADHD medication?</summary>
+      <div class="faq-body">No. Bloomwise is a nutritional supplement, not a medicine. It is not meant to diagnose, treat, cure or prevent any disease. Never change a prescription without your child's doctor.</div>
+    </details>
+    <details>
+      <summary>What ages?</summary>
+      <div class="faq-body">Made for children [AGE RANGE — CONFIRM]. Under [X], or dealing with any health condition or medication? Talk to your doctor first.</div>
+    </details>
+    <details>
+      <summary>How much saffron is in each one?</summary>
+      <div class="faq-body">[CONFIRM MG — do not publish without this number.]</div>
+    </details>
+    <details>
+      <summary>My child refuses everything.</summary>
+      <div class="faq-body">It's the only meltable out there. Melts in seconds, no sugar, no chewing. That exact standoff is the problem it was built to end.</div>
+    </details>
+    <details>
+      <summary>How long before we see anything?</summary>
+      <div class="faq-body">Give it 60 days. Most real changes show up between weeks 3 and 12.</div>
+    </details>
+    <details>
+      <summary>Can he take it with his current meds?</summary>
+      <div class="faq-body">Ask your child's doctor. Many parents do, but that call belongs to the person who knows your child's history.</div>
+    </details>
+  </div>
+
+  <!-- ================= LEGAL ================= -->
+  <div class="legal">
+    <p>These statements have not been evaluated by the Food and Drug Administration. This product is not intended to diagnose, treat, cure or prevent any disease. Bloomwise is a dietary supplement and not a substitute for medical care. Consult your child's healthcare provider before starting any supplement; never stop or alter a prescribed medication without medical supervision. Individual results vary. Testimonials reflect individual experiences, not typical results.</p>
+    <p>Study referenced: Baziar S, et al. "Crocus sativus L. Versus Methylphenidate in Treatment of Children with Attention-Deficit/Hyperactivity Disorder: A Randomized, Double-Blind Pilot Study." <em>J Child Adolesc Psychopharmacol.</em> 2019;29(3):205–212. <a href="https://journals.sagepub.com/doi/10.1089/cap.2018.0146" target="_blank" rel="noopener">doi:10.1089/cap.2018.0146</a> · Also indexed on <a href="https://pubmed.ncbi.nlm.nih.gov/30741567/" target="_blank" rel="noopener">PubMed (30741567)</a>.</p>
+  </div>
+  <div class="footer-brand">Bloomwise Kids · Advertorial · hellobloomkids.com</div>
+</main>
+
+<!-- sticky mobile CTA -->
+<div class="sticky-cta">
+  <a class="btn btn-primary" href="#offer">Claim 50% OFF — Back to School</a>
+</div>
+
+</body>
+</html>
